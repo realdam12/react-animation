@@ -62,10 +62,16 @@ function Shape() {
 
 const SpinShape = () => {
     return (
-        <section className="spin">
+        <section
+            className="spin"
+            style={{ width: "100%", height: "100vh" }}
+        >
             <Canvas camera={{ position: [0, 0, 6] }}>
+                <corlor attach="background" args={["#111111"]} />
+
                 <ambientLight intensity={1} />
                 <directionalLight position={[3, 4, 5]} intensity={3} />
+
                 <Shape />
             </Canvas>
         </section>
